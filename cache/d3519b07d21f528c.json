@@ -104,9 +104,9 @@
    "big_lines": 0
   },
   "31a7704d914d54d2dec08afa569ea6ec02b0f8a0e4d73679eea732b898b6c872": {
-   "total": 4,
-   "mine": 3,
-   "add": 930,
+   "total": 6,
+   "mine": 4,
+   "add": 1206,
    "del": 2,
    "merges": 0,
    "big": 0,
@@ -275,7 +275,7 @@
    "big_lines": 0
   },
   "9de5e5cc2e8a34b58f15ac85521c2b85e1a9848cf771d943494b9d1e10bcde83": {
-   "total": 105,
+   "total": 106,
    "mine": 35,
    "add": 2291,
    "del": 293,
