@@ -220,6 +220,15 @@
    "big": 0,
    "big_lines": 0
   },
+  "8dc47839e1fa7725b87b647a2f5de19e8a36fa4eb26af2e987c5f4cdb502dbe1": {
+   "total": 609,
+   "mine": 534,
+   "add": 71820,
+   "del": 59334,
+   "merges": 33,
+   "big": 0,
+   "big_lines": 0
+  },
   "930061a268a9cf63a260d3233f5997f82bed48eade9dd89967cc42195f524297": {
    "total": 22,
    "mine": 2,
@@ -266,7 +275,7 @@
    "big_lines": 0
   },
   "9de5e5cc2e8a34b58f15ac85521c2b85e1a9848cf771d943494b9d1e10bcde83": {
-   "total": 114,
+   "total": 115,
    "mine": 35,
    "add": 2291,
    "del": 293,
@@ -379,15 +388,6 @@
    "add": 1346,
    "del": 172,
    "merges": 0,
-   "big": 0,
-   "big_lines": 0
-  },
-  "d10f229b72a1ebe8d3a2d795b41552cb56a67a10268ba0370d96cb4fcee3f431": {
-   "total": 593,
-   "mine": 525,
-   "add": 60877,
-   "del": 54819,
-   "merges": 29,
    "big": 0,
    "big_lines": 0
   },
